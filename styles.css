@@ -166,6 +166,15 @@ dialog::backdrop { background: none; }
 .card-actions:has(.main[hidden]) #againBtn { background: var(--pick); color: var(--pick-ink); }
 @keyframes pop { from { transform: scale(.8); opacity: 0; } }
 
+.link { padding: 0; border: 0; background: none; text-decoration: underline; }
+
+/* ---------- Credits ---------- */
+.credits { text-align: left; }
+.credits h3 { margin-top: 16px; font: 400 20px/1.2 'Lilita One', system-ui, sans-serif; }
+.credits p { margin: 4px 0 0; font-size: 15px; text-wrap: wrap; }
+.credits a { color: inherit; }
+.credits .main { width: 100%; margin-top: 24px; }
+
 /* ---------- Wider screens: one row of controls ---------- */
 @media (min-width: 760px) {
     header { grid-template-columns: minmax(0, 1fr) auto auto; padding-top: 18px; }

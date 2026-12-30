@@ -57,4 +57,9 @@ where n is the number of disks.
 
 ## Credits
 
-Built with assistance from Trae AI and Claude. Title font: [Lilita One](https://fonts.google.com/specimen/Lilita+One) (SIL Open Font License).
+The game shows these under "Credits" at the bottom of the screen.
+
+- Built by [T0biii](https://t0biii.dev) with assistance from Trae AI and Claude
+- Fonts: [Lilita One](https://fonts.google.com/specimen/Lilita+One) and [Poppins](https://fonts.google.com/specimen/Poppins), both under the SIL Open Font License 1.1 (texts in `fonts/`)
+- Sounds: [Mixkit](https://mixkit.co/free-sound-effects/), under the [Mixkit license](https://mixkit.co/license/)
+- Confetti: [canvas-confetti](https://github.com/catdad/canvas-confetti) by Kiril Vatev, ISC License (text in `dist/`)

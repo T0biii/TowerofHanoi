@@ -116,8 +116,12 @@ class TowerOfHanoi {
         // Also covers the Escape key and the Android back gesture.
         dialog.addEventListener('close', () => { if (this.won) this.restart(); });
 
+        const credits = $('creditsDialog');
+        $('creditsBtn').addEventListener('click', () => credits.showModal());
+        credits.addEventListener('click', (e) => { if (e.target === credits) credits.close(); });
+
         document.addEventListener('keydown', (e) => {
-            if (this.won || e.altKey) return;
+            if (this.won || credits.open || e.altKey) return;
             const key = e.key.toLowerCase();
             if (e.ctrlKey || e.metaKey) {
                 if (key === 'z' && !e.shiftKey) { e.preventDefault(); this.undo(); }
@@ -343,7 +347,7 @@ class TowerOfHanoi {
     }
 
     tick() {
-        if (this.won || document.hidden || !this.history.length) return;
+        if (this.won || document.hidden || $('creditsDialog').open || !this.history.length) return;
         this.seconds++;
         $('time').textContent = formatTime(this.seconds);
     }

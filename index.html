@@ -125,7 +125,7 @@
             <button id="hintBtn" type="button">Hint</button>
             <button id="resetBtn" type="button">Restart</button>
         </div>
-        <footer><a href="https://github.com/T0biii/TowerofHanoi" target="_blank" rel="noopener">Source code</a> · Made with AI and ❤️ by <a href="https://t0biii.dev" target="_blank" rel="noopener">T0biii</a></footer>
+        <footer><a href="https://github.com/T0biii/TowerofHanoi" target="_blank" rel="noopener">Code</a> · <button id="creditsBtn" class="link" type="button">Credits</button> · Made with AI and ❤️ by <a href="https://t0biii.dev" target="_blank" rel="noopener">T0biii</a></footer>
     </section>
 
     <dialog id="winDialog" aria-labelledby="winTitle">
@@ -139,6 +139,22 @@
             </div>
         </div>
         <canvas id="confetti" aria-hidden="true"></canvas>
+    </dialog>
+
+    <dialog id="creditsDialog" aria-labelledby="creditsTitle">
+        <div class="card credits">
+            <h2 id="creditsTitle">Credits</h2>
+            <h3>Game</h3>
+            <p>Made by <a href="https://t0biii.dev" target="_blank" rel="noopener">T0biii</a> with help from Trae AI and Claude. <a href="https://github.com/T0biii/TowerofHanoi" target="_blank" rel="noopener">Source code on GitHub</a>.</p>
+            <h3>Fonts</h3>
+            <p><a href="https://fonts.google.com/specimen/Lilita+One" target="_blank" rel="noopener">Lilita One</a>, © 2011 Juan Montoreano. <a href="fonts/lilita-one-LICENSE.txt" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</p>
+            <p><a href="https://fonts.google.com/specimen/Poppins" target="_blank" rel="noopener">Poppins</a>, © 2020 The Poppins Project Authors. <a href="fonts/poppins-LICENSE.txt" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</p>
+            <h3>Sounds</h3>
+            <p>Arrow whoosh, Achievement bell and Video game blood splash from <a href="https://mixkit.co/free-sound-effects/" target="_blank" rel="noopener">Mixkit</a>. <a href="https://mixkit.co/license/" target="_blank" rel="noopener">Mixkit license</a>.</p>
+            <h3>Confetti</h3>
+            <p><a href="https://github.com/catdad/canvas-confetti" target="_blank" rel="noopener">canvas-confetti</a>, © 2020 Kiril Vatev. <a href="dist/confetti-LICENSE.txt" target="_blank" rel="noopener">ISC License</a>.</p>
+            <form method="dialog"><button class="main">Back to the game</button></form>
+        </div>
     </dialog>
 </body>
 </html>
