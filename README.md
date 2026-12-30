@@ -4,37 +4,44 @@ A modern, interactive implementation of the classic Tower of Hanoi puzzle game b
 
 Give it a try: https://towerofhanoi.t0biii.dev/ or https://t0biii.github.io/TowerofHanoi/
 
+![The game with six disks in front of Ha Long Bay](og-image.jpg)
+
 ## Features
 
-- Drag and drop interface
-- Customizable number of disks (3-6)
-- Move counter with minimum moves display
-- Dark/Light theme toggle
-- Celebration animation on completion
-- Responsive design
-- Local theme preference storage
+- Made for phones: tap a tower to lift a disk and tap again to place it, or drag it
+- Fits any screen without scrolling, upright or sideways
+- 3 to 8 disks
+- Undo, and a hint that shows the best next move from any position
+- Move counter, timer and your best result for each number of disks
+- Night and day theme, sound effects with mute
+- Can be added to the home screen and opens there without the browser bar
+- Playable with a keyboard and a screen reader
 
 ## How to Play
 
-1. **Objective**: Move all disks from the leftmost tower to the rightmost tower
+1. **Objective**: Move all disks from the left tower to the right tower
 2. **Rules**:
    - Only one disk can be moved at a time
    - A larger disk cannot be placed on top of a smaller disk
    - Only the top disk of any tower can be moved
 
-## Getting Started
+| Key | Action |
+| --- | --- |
+| `1` `2` `3` | Lift from or place on the left, middle or right tower |
+| `U` or `Ctrl`+`Z` | Undo |
+| `H` | Hint |
+| `Esc` | Put the lifted disk back |
 
-1. Open `index.html` in a web browser
-2. Select the number of disks (3-6) using the dropdown
-3. Drag and drop disks between towers
-4. Try to complete the puzzle in the minimum number of moves
+## Development
 
-## Technical Details
+Plain HTML, CSS and JavaScript with no build step. Serve the folder and open it:
 
-- Pure HTML, CSS, and JavaScript implementation
-- No external dependencies except for the confetti animation
-- Responsive design that works on both desktop and mobile devices
-- Local storage for theme preferences
+```sh
+python3 -m http.server
+```
+
+Settings and best results are kept in the browser's local storage. The only library is
+[canvas-confetti](https://github.com/catdad/canvas-confetti), included in `dist/`.
 
 ## Minimum Moves Formula
 
@@ -45,7 +52,9 @@ where n is the number of disks.
 - 4 disks: 15 moves
 - 5 disks: 31 moves
 - 6 disks: 63 moves
+- 7 disks: 127 moves
+- 8 disks: 255 moves
 
 ## Credits
 
-Built with assistance from Trae AI
+Built with assistance from Trae AI and Claude. Title font: [Lilita One](https://fonts.google.com/specimen/Lilita+One) (SIL Open Font License).
